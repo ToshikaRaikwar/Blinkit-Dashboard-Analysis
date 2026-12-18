@@ -2,8 +2,6 @@
 
 An interactive Power BI dashboard analysing sales performance, customer ratings and outlet performance for **Blinkit**, India's quick-commerce grocery app.
 
-![Dashboard Preview](screenshots/dashboard.png)
-
 ---
 
 ## 📌 Project Objective
